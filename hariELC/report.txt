@@ -1,0 +1,7 @@
+Course ID: 100
+Course Name: java
+Credits: 3
+Max Strength: 10
+Enrolled Students:
+   - 100 : hari
+----------------------------------
